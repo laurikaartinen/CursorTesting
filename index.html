@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bold Design LLC - Bold & Humane</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'ui-bg': '#0d0204',
+                        'secondary-brand': '#271e25',
+                        'primary-brand': '#0f0fee',
+                        'main-text': '#d7d7e4',
+                        'secondary-text': '#908da0',
+                        'tertiary-brand': '#fff3dc',
+                        'white': '#ffffff'
+                    },
+                    fontFamily: {
+                        'space-grotesk': ['Space Grotesk', 'sans-serif'],
+                        'outfit': ['Outfit', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-shadow {
+            text-shadow: #000000 0px 0px 5px;
+        }
+        .adjustLetterSpacing {
+            letter-spacing: -0.02em;
+        }
+    </style>
+</head>
+<body class="bg-ui-bg text-main-text font-outfit">
+    <!-- Navigation -->
+    <nav class="bg-ui-bg shadow-sm border-b border-secondary-brand/20">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <button class="text-white p-2">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="font-space-grotesk font-bold text-white text-lg tracking-tight">
+                    Bold Design LLC
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <button class="text-white p-2" onclick="window.location.href='signup.html'">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Space Background -->
+    <section class="relative">
+        <div class="max-w-7xl mx-auto px-10 py-8">
+            <div class="relative rounded-[22px] overflow-hidden border-2 border-secondary-brand">
+                <!-- Background Image Placeholder - Replace with actual image -->
+                <div class="bg-gradient-to-br from-blue-900 via-purple-900 to-black h-[400px] relative">
+                    <!-- Stars effect -->
+                    <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%23ffffff" fill-opacity="0.1"%3E%3Ccircle cx="30" cy="30" r="1"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-30"></div>
+                    
+                    <!-- Satellite illustration -->
+                    <div class="absolute top-1/4 right-1/4 w-16 h-16">
+                        <div class="w-full h-full bg-white/20 rounded-full relative">
+                            <div class="absolute inset-2 bg-white/40 rounded-full"></div>
+                            <div class="absolute -top-2 left-1/2 transform -translate-x-1/2 w-1 h-8 bg-white/60"></div>
+                            <div class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-1 h-8 bg-white/60"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Content -->
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="text-center">
+                        <h1 class="font-space-grotesk font-bold text-4xl text-tertiary-brand text-shadow tracking-tight">
+                            Bold & Humane
+                        </h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-5">
+        <!-- Tagline Section -->
+        <section class="py-10">
+            <div class="flex flex-col lg:flex-row items-center justify-center gap-20 text-center lg:text-left">
+                <div class="flex flex-col lg:flex-row items-center gap-20">
+                    <h2 class="font-space-grotesk font-bold text-4xl text-main-text tracking-tight whitespace-nowrap">
+                        Designing the future
+                    </h2>
+                    <p class="font-outfit text-lg text-main-text max-w-md leading-relaxed">
+                        Explore our innovative solutions that combine creativity with safety.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="py-10">
+            <div class="text-center mb-10">
+                <h3 class="font-space-grotesk font-bold text-2xl text-main-text tracking-tight">
+                    Our Core Services
+                </h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 max-w-7xl mx-auto">
+                <!-- Service Card 1 -->
+                <div class="bg-secondary-brand rounded-[22px] p-5 h-[220px] flex flex-col gap-4">
+                    <div class="bg-primary-brand rounded-full w-12 h-12 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-space-grotesk font-bold text-main-text text-base tracking-tight mb-2">
+                            Innovative Design
+                        </h4>
+                        <p class="font-outfit text-secondary-text text-sm leading-relaxed">
+                            Innovative design solutions that capture the essence of boldness and humanity.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-secondary-brand rounded-[22px] p-5 h-[220px] flex flex-col gap-4">
+                    <div class="bg-primary-brand rounded-full w-12 h-12 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-space-grotesk font-bold text-main-text text-base tracking-tight mb-2">
+                            Space Tech
+                        </h4>
+                        <p class="font-outfit text-secondary-text text-sm leading-relaxed">
+                            Cutting-edge space technology integration for a safer tomorrow.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-secondary-brand rounded-[22px] p-5 h-[220px] flex flex-col gap-4">
+                    <div class="bg-primary-brand rounded-full w-12 h-12 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-space-grotesk font-bold text-main-text text-base tracking-tight mb-2">
+                            Safety Assurance
+                        </h4>
+                        <p class="font-outfit text-secondary-text text-sm leading-relaxed">
+                            Ensuring safety in every design, from concept to completion.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="bg-secondary-brand rounded-[22px] p-5 h-[220px] flex flex-col gap-4">
+                    <div class="bg-primary-brand rounded-full w-12 h-12 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-space-grotesk font-bold text-main-text text-base tracking-tight mb-2">
+                            Creative Solutions
+                        </h4>
+                        <p class="font-outfit text-secondary-text text-sm leading-relaxed">
+                            Bringing your ideas to life with bold and creative solutions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Buttons -->
+        <section class="py-10">
+            <div class="flex flex-col sm:flex-row gap-5 justify-center items-center max-w-2xl mx-auto">
+                <button class="bg-primary-brand text-white font-outfit font-medium px-6 py-3 rounded-full text-lg flex-1 sm:flex-none hover:bg-primary-brand/90 transition-colors">
+                    Get Started
+                </button>
+                <button class="bg-secondary-brand text-main-text font-outfit font-medium px-6 py-3 rounded-full text-lg flex-1 sm:flex-none hover:bg-secondary-brand/80 transition-colors">
+                    Learn More
+                </button>
+                <button class="border border-secondary-brand text-main-text font-outfit font-medium px-6 py-3 rounded-full text-lg flex-1 sm:flex-none hover:bg-secondary-brand/20 transition-colors">
+                    Contact Us
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Add any interactive functionality here
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html> 
